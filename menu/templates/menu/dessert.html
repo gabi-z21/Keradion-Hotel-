@@ -1,0 +1,41 @@
+{% extends "menu/base.html" %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'menu/style.css' %}">
+
+{% block category_name %}
+dessert
+{% endblock %}
+
+{% block items %}
+<div class = "container">
+    <div class="item">
+           <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
+             <p>Omelette</p>
+        <p>450 birr</p>
+    </div>
+    <div class="item">
+    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
+    <p>Omelette</p>
+    <p>450 birr</p>
+</div>
+<div class="item">
+    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
+    <p>Omelette</p>
+    <p>450 birr</p>
+</div>
+<div class="item">
+    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
+    <p>Omelette</p>
+    <p>450 birr</p>
+</div>
+<div class="item">
+    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
+    <p>Omelette</p>
+    <p>450 birr</p>
+</div>
+
+</div>
+{% endblock %}
+
+
+

@@ -1,0 +1,47 @@
+{% extends "menu/base.html" %}
+{% load static %}
+
+{% block items %}
+<div class="container">
+    <a href="/breakfast" class="primary_options"> 
+        <div class="item">
+        <img src="{% static 'menu/breakfastimage.webp' %}" alt="breakfast image">
+        <h4>BreakFast</h4>
+        </div>
+    </a>
+    <a href="/lunch" class="primary_options"> 
+        <div class ="item">
+        <img src="{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+        <h4>Lunch</h4>
+        </div>
+    </a>
+
+    <a href="/dinner" class="primary_options"> 
+        <div class="item">
+        <img src="{% static 'menu/dinnerimage.webp' %}" alt="dinner image">
+        <h4>Dinner</h4>
+    </div>
+    </a>
+
+    <a href="/dessert" class="primary_options"> 
+         <div class="item">
+        <img src="{% static 'menu/dessertimage.webp' %}" alt="dessert image">
+        <h4>Dessert</h4>
+         </div>
+    </a>
+
+
+    <a href="/traditional-food" class="primary_options"> 
+          <div class="item">
+        <img src="{% static 'menu/traditionaldishesimages.png' %}" alt="traditional food image">
+        <h4>Traditional Food</h4>
+          </div>
+        </a>
+    <a href="/drinks" class="primary_options"> 
+        <div class="item">
+        <img src="{% static 'menu/drinksimage.png' %}" alt="drinks image">
+        <h4>Drinks</h4>
+        </div>
+      </a>
+</div>
+{% endblock %}
