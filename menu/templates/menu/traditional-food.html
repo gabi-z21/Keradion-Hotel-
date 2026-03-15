@@ -1,0 +1,45 @@
+
+{% extends "menu/base.html" %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'menu/style.css' %}">
+
+{% block content %}
+Traditional foods
+{%  endblock %}
+
+{% block items %}
+<div class = "container">
+ <a href="{% url 'korean_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Korean traditional foods</h4>
+            </a>
+
+    <a href="{% url 'turkish_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Turkish traditional foods</h4>
+            </a>
+
+     <a href="{% url 'ethiopian_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Ethiopian traditional foods</h4>
+            </a>
+
+     <a href="{% url 'mexican_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Mexican traditional foods</h4>
+            </a>
+
+     <a href="{% url 'chinese_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Chinese traditional foods</h4>
+            </a>
+
+     <a href="{% url 'france_food' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>French traditional foods</h4>
+            </a>
+
+
+    </div>
+{%  endblock %}
+

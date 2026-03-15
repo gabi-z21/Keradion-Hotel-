@@ -1,0 +1,34 @@
+{% extends "menu/base.html" %}
+{% load static %}
+<link rel="stylesheet" href="{% static 'menu/style.css' %}">
+
+{% block category_name%}
+ 
+Drinks
+
+{% endblock %}
+{% block items %}
+<div class = "container">
+ <a href="{% url 'hot_drinks' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>hot drinks</h4>
+            </a>
+
+    <a href="{% url 'soft_drinks' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>soft drinks</h4>
+            </a>
+
+     <a href="{% url 'alcohol' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>alcohol</h4>
+            </a>
+
+     <a href="{% url 'juice' %}" class = "secondary_options"> 
+            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
+            <h4>Juice</h4>
+            </a>
+
+    </div>
+{% endblock %}
+
