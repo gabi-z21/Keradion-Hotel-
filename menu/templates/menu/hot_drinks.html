@@ -7,31 +7,82 @@ Hot Drinks
 {% endblock %}
 
 {% block items %}
-<div class = "container">
-    <div class="item">
-           <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-             <p>Omelette</p>
-        <p>450 birr</p>
+<div class = "menu-container">
+    <div class="item"
+    data-modal = "true"
+    data-image="{%static 'menu/espresso.webp' %}" alt="one item"
+    data-name ="Espresso"
+    data-ingredients = "strong coffee"
+    data-price = "140">
+
+           <img src = "{% static 'menu/espresso.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Espresso </p>
+             <p>  140 birr </p>
     </div>
-    <div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+    </div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/capuccino.jpg' %}" alt="one item"
+    data-name ="Cappuccino"
+    data-ingredients = "Espresso, steamed milk, cocoa powder, milk foam"
+    data-price = "160">
+
+           <img src = "{% static 'menu/capuccino.jpg' %}" alt="one item">
+           <div class="main-info">
+             <p> Cappucino </p>
+             <p>  160 birr </p>
+           </div>
 </div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/hot_chocolate.webp' %}" alt="one item"
+    data-name ="Hot Chocolate"
+    data-ingredients = "Cocoa powder, melted chocolate, hot milk, sugar, whipped cream"
+    data-price = "300">
+
+           <img src = "{% static 'menu/hot_chocolate.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Hot Chocolate </p>
+             <p>  300 birr </p>
+           </div>
 </div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/latte.webp' %}" alt="one item"
+    data-name ="Latte"
+    data-ingredients = "smooth blend of Espresso and creamy steamed milk"
+    data-price = "250">
+
+           <img src = "{% static 'menu/latte.webp' %}" alt="one item">
+           <div class="main-info">
+             <p>Latte</p>
+             <p>  250 birr </p>
+           </div>
+</div><div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/chai_latte].webp' %}" alt="one item"
+    data-name ="Chai Latte"
+    data-ingredients = "Black tea, milk, cinnamon, ginger, cloves, sugar"
+    data-price = "300">
+
+           <img src = "{% static 'menu/chai_latte].webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Chai Latte </p>
+             <p>  300 birr </p>
+           </div>
+</div><div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/herbal_tea.webp' %}" alt="one item"
+    data-name ="Herbal tea"
+    data-ingredients = "chamomile, mint, lavender, optional honey"
+    data-price = "100">
+
+           <img src = "{% static 'menu/herbal_tea.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Herbal Tea</p>
+             <p>  100 birr </p>
+           </div>
 </div>
 
 </div>
