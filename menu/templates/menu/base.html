@@ -7,7 +7,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keradion_hotel</title>
+    <link rel="stylesheet" href="{% static 'menu/output.css' %}">
     <link rel="stylesheet" href="{% static 'menu/style.css' %}?v=2">
+    <script src="https://cdn.tailwindcss.com"></script>
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
       <link rel="preconnect" href="https://fonts.googleapis.com">
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,21 +30,100 @@
         <i class="fa fa-search"></i>
       </button>
       </div>
-      <button class="menu-button">
-        <i class="fa fa-bars"></i>
-      </button>
+     <button id="menu-button" class="menu-button">
+  <i class="fa fa-bars"></i>
+</button>
+
+<nav id="upper-menu"
+     class="opacity-0 scale-95 -translate-y-2 pointer-events-none
+            transition-all duration-300 ease-in-out">
+  <ul>
+    <li class="list">
+        <a href="about.html"
+        class="block px-2 py-0 rounded">Home</a></li>
+
+    <li class="with-subs list">
+      <button class="upper-option">Theme</button>
+      <ul class="submenu max-h-0 overflow-hidden opacity-0 transition-all duration-300">
+        <li><a href="#">Light</a></li>
+        <li><a href="#">Dark</a></li>
+      </ul>
+    </li>
+
+    <li class="with-subs list">
+      <button class="upper-option">Contact</button>
+      <ul class="submenu max-h-0 overflow-hidden opacity-0 transition-all duration-300">
+        <li>Email:info@keradion.com</li>
+        <li>Phone: +1234456678856</li>
+      </ul>
+    </li>
+
+    <li class="list"><a href="history.html"
+        class="block px-2 py-0 rounded">My History</a></li>
+  </ul>
+</nav>
+
     </div>
     </div>
     </header>
-    <body>
+    <body class="bg-slate-900">
       <div class="main-content">
     {% block category_name %}
     {% endblock %}
     </div>
-    {% block items %}
-    {% endblock %}
+   <div id="foodModal" class="modal hidden fixed inset-0 flex justify-center items-start pt-[100px] bg-black bg-opacity-50 z-50">
+
+            <button class ="arrow left absolute left-10 h-[100px] top-1/2 -translate-y-1/2 bg-blue-200 bg-opacity-100 hover:bg-blue-400 hover:bg-opacity-50 text-white p-2 rounded-full">&#10094;</button>
+    <div class="modal-content relative bg-sky-50 w-[400px] max-h-[80vh] overflow-y-auto flex flex-col items-stretch p-6 rounded-xl">
+        
+        <span class="close absolute font-bold top-1 right-3 text-2xl flex items-center justify-center cursor-pointer text-red-950 hover:bg-pink-800 w-8 h-8">&times;</span>
+        
+      
+        <img id ="modal-image" class ="w-45 h-auto max-h-40 object-contain rounded-xl mb-6">
+   <div class="gap-4 flex flex-col w-full"><div class="gap-4 flex flex-col w-full">
+        <div class ="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 w-full">
+          <h2 id="modal-title" class="border bg-mauve p-2 font-vibes font-bold text-2xl text-yellow-950 rounded-lg break-words w-full md:w-3/4"></h2>
+          <p id="modal-price"  class="border bg-mauve p-2 font-vibes font-bold text-2xl text-yellow-950 rounded-lg witespace-nowrap w-full after:content-['birr'] md:w-auto text-left"></p>
+        </div>
     </div>
-   {% block scripts %}
-   {% endblock %} 
+        <!-- Ingredients -->
+        <div class="dropdown">
+            <button  class="dropdown-header flex justify-center items-center gap-3 border rounded-xl bg-gray-300 hover:bg-gray-400  text-red-950 w-full font-vibes text-xl">
+                <p>Ingredients</p>
+                <span id="arrow-down">▼</span>
+            </button>
+                    <div class="dropdown-body hidden font-serif text-lg border rounded-lg max-h-100 overflow-y-auto" id="modal-ingredients"></div>
+           </div>
+  </div>
+
+        <!-- Specifications -->
+        <div class="dropdown">
+            <button class= "dropdown-header flex justify-center items-center gap-3 border rounded-xl bg-gray-300 hover:bg-gray-400  text-red-950 w-full font-vibes text-xl max-h-100 overflow-y-auto">
+                <p>Specifications </p>
+                <span id="spec-arrow">▼</span>
+            </button>
+
+            <div class="dropdown-body hidden overflow-y-auto flex flex-col gap-2 items-stretch bg-gray-100 p-2 rounded-lg">
+                <textarea id="spec-box" maxlength="200" placeholder="Add your specification " class="w-full h-full rounded-lg resize-y overflow-y-auto"></textarea>
+                <div class= "flex justify-end">
+                 <button id="save-spec" class=" w-20 bg-blue-300 hover:bg-blue-700 text-amber-950 p-2 rounded-lg">Save</button>
+                </div>
+            </div>
+        </div>
+       
+<div class="order-placeholder">
+        <button class="order-btn rounded-xl bg-blue-500 hover:bg-blue-700 text-white p-2">Place Order</button>
+ </div>
+ </div>
+ <button class="arrow right absolute right-10 h-[100px] top-1/2 -translate-y-1/2 bg-blue-200 bg-opacity-100 hover:bg-blue-400 hover:bg-opacity-50 text-white p-2 rounded-full">&#10095;</button>
+
+</div>
+</div>
+  {% block items %}
+  {% endblock %}
+
+
+ <script src = "{% static 'menu/script.js' %}?v=1"></script>
+
 </body>
 </html>

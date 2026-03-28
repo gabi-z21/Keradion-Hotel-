@@ -8,26 +8,51 @@ Drinks
 
 {% endblock %}
 {% block items %}
-<div class = "container">
- <a href="{% url 'hot_drinks' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>hot drinks</h4>
-            </a>
-
-    <a href="{% url 'soft_drinks' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>soft drinks</h4>
-            </a>
-
-     <a href="{% url 'alcohol' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>alcohol</h4>
-            </a>
-
-     <a href="{% url 'juice' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Juice</h4>
-            </a>
+<div class="menu-container">
+ <a href="{% url 'hot_drinks' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/drinks/hot.webp' %}"
+       data-name="Hot Drinks"
+       data-description="hot drinks of keradion hotel">
+            <img src = "{% static 'menu/drinks/hot.webp' %}" alt="Hot_drinks image">
+            <div class = "category-info">
+               <h4>Hot Drinks</h4>
+            </div>
+       </div>
+ </a>
+  <a href="{% url 'juice' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/drinks/juice.webp' %}"
+       data-name="Fresh Juices"
+       data-description="Fresh healthy juices">
+            <img src = "{% static 'menu/drinks/juice.webp' %}" alt="Fresh_corner image">
+            <div class = "category-info">
+               <h4>Fresh Juices</h4>
+            </div>
+       </div>
+ </a> 
+  <a href="{% url 'soft_drinks' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/drinks/soft.webp' %}"
+       data-name="Soft Drinks"
+       data-description=" soft drinks of keradion hotel">
+            <img src = "{% static 'menu/drinks/soft.webp' %}" alt="soft_drinks image">
+            <div class = "category-info">
+               <h4>Soft Drinks</h4>
+            </div>
+       </div>
+ </a> 
+ <a href="{% url 'alcohol' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/drinks/alcohols.webp' %}"
+       data-name="Alcohol"
+       data-description="Luxurios Alcoholic beverages">
+            <img src = "{% static 'menu/drinks/alcohols.webp' %}" alt="alcohols image">
+            <div class = "category-info">
+               <h4>Alcohol</h4>
+            </div>
+       </div>
+ </a>
 
     </div>
 {% endblock %}
