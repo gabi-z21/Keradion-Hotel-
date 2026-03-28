@@ -7,8 +7,8 @@ Breakfast
 {% endblock %}
 
 {% block items %}
-<div class = "container">
-    <div class="item"
+<div class = "menu-container">
+    <div class="item " data-modal = "true"
        data-name="Omelette"
        data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
        data-ingredients = "abee, kebe,almuna"
@@ -17,22 +17,21 @@ Breakfast
             <div class="menu-info">
             <p>Omelette</p>
             <p>450 birr</p>
-            <button class = "order"> Place Order</button>
             </div>
-            </div>
-    <div class="item"
-     data-name="banana"
-     data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
+    </div>
+    <div class="item" data-modal="true"
+       data-name="banana"
+       data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
        data-ingredients = "abee, kebe,almuna"
        data-price = "450">
           <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
           <div class="menu-info">
             <p>banana</p>
         <p>450 birr</p>
-        <button class = "order"> Place Order</button>
         </div>
 </div>
 <div class="item"
+data-modal="true"
  data-name="Omelette"
  data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
        data-ingredients = "abee, kebe,almuna"
@@ -41,9 +40,11 @@ Breakfast
     <div class="menu-info">
              <p>Omelette</p>
              <p>450 birr</p>
+
     </div>
 </div>
 <div class="item"
+data-modal="true"
 data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
  data-name="Omelette"
        data-ingredients = "abee, kebe,almuna"
@@ -52,10 +53,10 @@ data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free
          <div class="menu-info">
             <p>Omelette</p>
            <p>450 birr</p>
-           <button class = "order"> Place Order</button>
            </div>
 </div>
 <div class="item"
+data-modal="true"
 data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
  data-name="Omelette"
        data-ingredients = "abee, kebe,almuna"
@@ -64,11 +65,11 @@ data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free
            <div class="menu-info">
               <p>Omelette</p>
               <p>450 birr</p>
-              <button class = "order"> Place Order</button>
               </div>
 </div>
 
 <div class="item"
+data-modal="true"
 data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
  data-name="Omelette"
        data-ingredients = "abee, kebe,almuna"
@@ -77,52 +78,8 @@ data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free
           <div class="menu-info">
             <p>Omelette</p>
             <p>450 birr</p>
-            <button class = "order"> Place Order</button>
             </div>
-</div>
-
-</div>
-<div id="foodModal" class="modal">
-
-    <div class="modal-content">
-
-        <span class="close">&times;</span>
-        
-
-        <img id ="modal-image">
-        <h2 id="modal-title"></h2>
-        <p id="modal-price"></p>
-        
-        <!-- navigator arrows -->
-         <button class ="arrow left">&#10094;</button>
-    <button class="arrow right">&#10095;</button>
-
-    
-        <!-- Ingredients -->
-        <div class="dropdown">
-            <button class="dropdown-header">Ingredients ▼</button>
-            <div class="dropdown-body" id="modal-ingredients"></div>
-        </div>
-
-        <!-- Specifications -->
-        <div class="dropdown">
-            <button class="dropdown-header">Specifications ▼</button>
-
-            <div class="dropdown-body">
-                <textarea id="spec-box" placeholder="Add your specification"></textarea>
-                <button id="save-spec">Save</button>
-            </div>
-        </div>
-
-        <button class="order-btn">Place Order</button>
-
-    </div>
-
 </div>
 
 {% endblock %}
 
-
-{% block scripts %}
-<script src = "{% static 'menu/script.js' %}?v=1"></script>
-{% endblock %}
