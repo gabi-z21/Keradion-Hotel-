@@ -1,4 +1,4 @@
-Keradion Hotel Project
+**Keradion Hotel Project**
 ##overview
 
 a full-stack project which uses Django for backend and HTML/CSS/JS for frontend.
