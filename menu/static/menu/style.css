@@ -120,6 +120,10 @@ body{
 }
 .item,
 .category{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
     background: #074178;
     border-top-left-radius: 20px;
     border-bottom-right-radius: 20px;
@@ -150,11 +154,12 @@ a {
 
 .item img,
 .category img {
-    width: 100%;
+    width: 200px;
     height: auto;
     max-height: 150px;
-    object-fit: contain;
-    border-radius: 10px;
+    object-fit: cover;
+    border-radius: 15px !important;
+    
 }
 .primary_options {
     cursor: pointer;
