@@ -8,38 +8,77 @@ Traditional foods
 {%  endblock %}
 
 {% block items %}
-<div class = "container">
+<div class = "menu-container">
  <a href="{% url 'korean_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Korean traditional foods</h4>
-            </a>
+       <div class="category"
+       dataimage="{% static 'menu/traditional/korean.webp' %}"
+       data-name="Korean traditional foods"
+       data-description="Korean traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/korean.webp' %}" alt="korean image">
+            <div class = "category-info">     
+              <h4>Korean Traditional Foods</h4>
+            </div>
+       </div>
+       </a>
 
-    <a href="{% url 'turkish_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Turkish traditional foods</h4>
-            </a>
+    <a href="{% url 'turkish_food' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/traditional/turkish.webp' %}"
+       data-name="Turkish traditional foods"
+       data-description="Turkish traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/turkish.webp' %}" alt="turkish image">
+            <div class = "category-info">     
+              <h4>Turkish Traditional Foods</h4>
+            </div>
+       </div>
+        </a>
 
      <a href="{% url 'ethiopian_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Ethiopian traditional foods</h4>
-            </a>
-
-     <a href="{% url 'mexican_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Mexican traditional foods</h4>
-            </a>
-
-     <a href="{% url 'chinese_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>Chinese traditional foods</h4>
-            </a>
-
+       <div class="category"
+       dataimage="{% static 'menu/traditional/ethiopia.webp' %}"
+       data-name="Ethiopian traditional foods"
+       data-description="Ethiopian traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/ethiopia.webp' %}" alt="ethiopian image">
+            <div class = "category-info">     
+              <h4>Ethiopian Traditional Foods</h4>
+            </div>
+       </div>
+ </a>
+     <a href="{% url 'mexican_food' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/traditional/mexico.webp' %}"
+       data-name="Mexican traditional foods"
+       data-description="Mexican traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/mexico.webp' %}" alt="mexican image">
+            <div class = "category-info">     
+              <h4>Mexican Traditional Foods</h4>
+            </div>
+       </div>
+ </a>
+     <a href="{% url 'chinese_food' %}" class = "secondary_options">
+       <div class="category"
+       dataimage="{% static 'menu/traditional/chinese.webp' %}"
+       data-name="Chinese traditional foods"
+       data-description="Chinese traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/chinese.webp' %}" alt="chinese image">
+            <div class = "category-info">     
+              <h4>Chinese Traditional Foods</h4>
+           
+            </div>
+       </div>
+ </a>
      <a href="{% url 'france_food' %}" class = "secondary_options"> 
-            <img src = "{% static 'menu/lunchimages.webp' %}" alt="lunch image">
-            <h4>French traditional foods</h4>
+       <div class="category"
+       dataimage="{% static 'menu/traditional/france.webp' %}"
+       data-name="French traditional foods"
+       data-description="French traditional foods of keradion hotel">
+            <img src = "{% static 'menu/traditional/france.webp' %}" alt="lunch image">
+            <div class = "category-info">     
+              <h4>French Traditional Foods</h4>
+           </div>
+            </div>
+
             </a>
-
-
     </div>
 {%  endblock %}
 

@@ -6,80 +6,97 @@
 Breakfast
 {% endblock %}
 
-{% block items %}
-<div class = "menu-container">
-    <div class="item " data-modal = "true"
-       data-name="Omelette"
-       data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-         <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-            <div class="menu-info">
-            <p>Omelette</p>
-            <p>450 birr</p>
-            </div>
-    </div>
-    <div class="item" data-modal="true"
-       data-name="banana"
-       data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-          <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-          <div class="menu-info">
-            <p>banana</p>
-        <p>450 birr</p>
-        </div>
-</div>
-<div class="item"
-data-modal="true"
- data-name="Omelette"
- data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-       <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <div class="menu-info">
-             <p>Omelette</p>
-             <p>450 birr</p>
 
-    </div>
-</div>
-<div class="item"
-data-modal="true"
-data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
- data-name="Omelette"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-         <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-         <div class="menu-info">
-            <p>Omelette</p>
-           <p>450 birr</p>
+{% block items %}
+
+
+<div class = "menu-container">
+   <div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/bfast/avocado.webp' %}" alt="one item"
+    data-name ="Avocado Toast"
+    data-ingredients = "Bread, avocado, eggs, olive oil, salt, pepper, chili flakes"
+    data-price = "650"
+    data-id ="1">
+
+           <img src = "{% static 'menu/bfast/avocado.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Avocado Toast </p>
+             <p>  650 birr </p>
            </div>
 </div>
 <div class="item"
-data-modal="true"
-data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
- data-name="Omelette"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-           <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-           <div class="menu-info">
-              <p>Omelette</p>
-              <p>450 birr</p>
-              </div>
+    data-modal="true"
+    data-image="{% static 'menu/bfast/crossiant.webp' %}" alt="one item"
+    data-name ="Croissant"
+    data-ingredients = "Croissant, butter, fruit jam"
+    data-price = "600"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/bfast/crossiant.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Croissant </p>
+             <p>  600 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/bfast/english.webp' %}" alt="one item"
+    data-name ="Full English Breakfast"
+    data-ingredients = "Eggs, sausages, bacon, baked beans, grilled tomato, mushrooms, toast"
+    data-price = "900"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/bfast/english.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Full English Breakfast </p>
+             <p>  900 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/bfast/fruit.webp' %}" alt="one item"
+    data-name ="Fruit Yogurt Parfait"
+    data-ingredients = "Yogurt, granola, mixed fruits (strawberry, banana, blueberry)u can specify other fruits of your choice, honey "
+    data-price = "800"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/bfast/fruit.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Fruit Yogurt Parfait </p>
+             <p>  800 birr </p>
+           </div>
+</div><div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/bfast/pancake.webp' %}" alt="one item"
+    data-name ="Pancakes"
+    data-ingredients = "Flour, eggs, milk, sugar, butter, maple syrup"
+    data-price = "950"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/bfast/pancake.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Pancakes </p>
+             <p>  950 birr </p>
+           </div>
+</div><div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/bfast/toast.webp' %}" alt="one item"
+    data-name ="French Toast"
+    data-ingredients = "bread, eggs, milk, sugar, cinnamon, fresh fruits, syrup"
+    data-price = "950"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/bfast/toast.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> French Toast </p>
+             <p>  950 birr </p>
+           </div>
 </div>
 
-<div class="item"
-data-modal="true"
-data-image = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}"
- data-name="Omelette"
-       data-ingredients = "abee, kebe,almuna"
-       data-price = "450">
-          <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-          <div class="menu-info">
-            <p>Omelette</p>
-            <p>450 birr</p>
-            </div>
 </div>
+
+
 
 {% endblock %}
 

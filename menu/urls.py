@@ -7,6 +7,9 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
+    path('place-order/', views.place_order, name='place_order'),
+    path('summary/', views.summary, name='summary'),
+    path('save-specs/', views.save_specs, name='save_specs'),
     path('', views.home, name='home'),
     path('breakfast/', views.breakfast, name='breakfast'),
     path('lunch/', views.lunch, name='lunch'),
@@ -24,6 +27,7 @@ urlpatterns = [
     path('traditional-food/china/', views.china, name='chinese_food'),
     path('traditional-food/ethiopia/', views.ethiopia, name='ethiopian_food'),
     path('traditional-food/french/', views.french, name='france_food'),
+
 
 
 ]

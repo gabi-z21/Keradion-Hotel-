@@ -3,38 +3,89 @@ m{% extends "menu/base.html" %}
 <link rel="stylesheet" href="{% static 'menu/style.css' %}">
 
 {% block category_name%}
-Turkish traditional foods
+Turkish Traditional Foods
 {% endblock %}
 
 {% block items %}
-<div class = "container">
-    <div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-       
-    <p>Omelette</p>
-        <p>450 birr</p>
-    </div>
-    <div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
+<div class = "menu-container">
+    <div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/kebab.webp' %}" alt="one item"
+    data-name ="kebab"
+    data-ingredients = "grilled meat, vegetables"
+    data-price = "850">
 
+           <img src = "{% static 'menu/turkey/kebab.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Kebab</p>
+             <p>  850 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/lahmacun.webp' %}" alt="one item"
+    data-name ="lahmacun"
+    data-ingredients = "flatbread, minced meat"
+    data-price = "950">
+
+           <img src = "{% static 'menu/turkey/lahmacun.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Lahmacun</p>
+             <p>  950 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/pide.webp' %}" alt="one item"
+    data-name ="pide"
+    data-ingredients = "flatbread, minced meat, onions"
+    data-price = "800">
+
+           <img src = "{% static 'menu/turkey/pide.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Pide</p>
+             <p>  800 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/dolmawebp' %}" alt="one item"
+    data-name ="dolma"
+    data-ingredients = "stuffed grape leaves, rice"
+    data-price = "900">
+
+           <img src = "{% static 'menu/turkey/dolma.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Dolma</p>
+             <p>  900 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/backlava.webp' %}" alt="one item"
+    data-name ="backlava"
+    data-ingredients = "Rice cakes, vegetables, meat"
+    data-price = "800">
+
+           <img src = "{% static 'menu/turkey/backlava.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Backlava</p>
+             <p>  800 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/turkey/manti.webp' %}" alt="one item"
+    data-name ="manti"
+    data-ingredients = "Dough, minced meat, onions, yogurt"
+    data-price = "900">
+
+           <img src = "{% static 'menu/turkey/manti.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Manti</p>
+             <p>  900 birr </p>
+           </div>
+</div>
 </div>
 {% endblock %}
 

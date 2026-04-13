@@ -3,42 +3,96 @@
 <link rel="stylesheet" href="{% static 'menu/style.css' %}">
 
 {% block category_name%}
-Chinese traditional foods
+Chinese Traditional Dishes
 {% endblock %}
 
 {% block items %}
-<div class = "container">
-    <div class="item">
-           <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-            <p>Omelette</p>
-        <p>450 birr</p>
-    </div>
-    <div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
-</div>
+<div class = "menu-container">
+    <div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/chow mein.webp' %}" alt="one item"
+    data-name ="Chow Meint"
+    data-ingredients = "Noodles, vegetables, soy sauce, chicken/beef"
+    data-price = "800"
+    data-id = "{{item.id}}">
 
+           <img src = "{% static 'menu/china/chow mein.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Chow Mein </p>
+             <p>  800 birr </p>
+           </div>
+     </div>
+           
+<div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/dumplings.webp' %}" alt="one item"
+    data-name ="Dumplings"
+    data-ingredients = "Dough, minced meat, cabbage, garlic"
+    data-price = "750"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/china/dumplings.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Dumplings </p>
+             <p>  750 birr </p>
+           </div>
+  </div>         
+<div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/kung.webp' %}" alt="one item"
+    data-name ="Kung Pao Chicken"
+    data-ingredients = "Chicken, peanuts, chili peppers, soy sauce, garlic"
+    data-price = "850"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/china/kung.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Kung Pao Chicken </p>
+             <p>  850 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/ricechina.webp' %}" alt="one item"
+    data-name ="Fried Rice"
+    data-ingredients = "Rice, eggs, vegetables, soy sauce, chicken/shrimp"
+    data-price = "700"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/china/ricechina.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Fried Rice </p>
+             <p>  700 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/rk.webp' %}" alt="one item"
+    data-name ="Sweet and Sour Pork"
+    data-ingredients = "Pork, pineapple, bell peppers, vinegar, sugar"
+    data-price = "900"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/china/rk.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Sweet and Sour Pork </p>
+             <p>  900 birr </p>
+           </div>
+</div>
+    <div class="item"
+    data-modal="true"
+    data-image="{% static 'menu/china/rolls.webp' %}" alt="one item"
+    data-name ="Spring Rolls"
+    data-ingredients = "Vegetables, wrappers, oil"
+    data-price = "600"
+    data-id = "{{item.id}}">
+
+           <img src = "{% static 'menu/china/rolls.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Spring Rolls </p>
+             <p>  600 birr </p>
+           </div>
+ </div>
 </div>
 {% endblock %}
 

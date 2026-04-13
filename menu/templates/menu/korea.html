@@ -3,35 +3,88 @@
 <link rel="stylesheet" href="{% static 'menu/style.css' %}">
 
 {% block category_name%}
-Korean traditional foods
+Korean Traditional Foods
 {% endblock %}
 
 {% block items %}
-<div class = "container">
-    <div class="item">
-          <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-             <p>Omelette</p>
-        <p>450 birr</p>
-    </div>
-    <div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class = "menu-container">
+   <div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/bibimap.webp' %}" alt="one item"
+    data-name ="Bibimbap"
+    data-ingredients = "Mixed vegetables, beef, rice, gochujang"
+    data-price = "850">
+
+           <img src = "{% static 'menu/korea/bibimap.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Bibimbap</p>
+             <p>  850 birr </p>
+           </div>
 </div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/bulgogi.jpg' %}" alt="one item"
+    data-name ="Bulgogi"
+    data-ingredients = "Marinated beef, vegetables, sauces"
+    data-price = "950">
+
+           <img src = "{% static 'menu/korea/bulgogi.jpg' %}" alt="one item">
+           <div class="main-info">
+             <p> Bulgogi</p>
+             <p>  950 birr </p>
+           </div>
 </div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/kimichi.webp' %}" alt="one item"
+    data-name ="Kimchi"
+    data-ingredients = "Napa cabbage, radish, garlic, ginger, chili powder"
+    data-price = "600">
+
+           <img src = "{% static 'menu/korea/kimichi.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Kimchi</p>
+             <p>  600 birr </p>
+           </div>
 </div>
-<div class="item">
-    <img src = "{% static 'menu/birthday-cake-on-blue-background-with-candles-free-photo.jpg' %}" alt="one item">
-    <p>Omelette</p>
-    <p>450 birr</p>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/japache.webp' %}" alt="one item"
+    data-name ="Japache"
+    data-ingredients = "Glass noodles, vegetables, beef"
+    data-price = "800">
+
+           <img src = "{% static 'menu/korea/japache.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Japache</p>
+             <p>  800 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/tteokboki.webp' %}" alt="one item"
+    data-name ="Tteokbokki"
+    data-ingredients = "Rice cakes, vegetables, meat"
+    data-price = "750">
+
+           <img src = "{% static 'menu/korea/tteokboki.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Tteokbokki</p>
+             <p>  750 birr </p>
+           </div>
+</div>
+<div class="item"
+    data-modal="true"
+    data-image="{%static 'menu/korea/chickenk.webp' %}" alt="one item"
+    data-name ="Korean Fried Chicken"
+    data-ingredients = "Seaweed, rice, vegetables, meat"
+    data-price = "900">
+
+           <img src = "{% static 'menu/korea/chickenk.webp' %}" alt="one item">
+           <div class="main-info">
+             <p> Korean Fried Chicken</p>
+             <p>  900 birr </p>
+           </div>
 </div>
 
 </div>

@@ -79,7 +79,7 @@
         <span class="close absolute font-bold top-1 right-3 text-2xl flex items-center justify-center cursor-pointer text-red-950 hover:bg-pink-800 w-8 h-8">&times;</span>
         
       
-        <img id ="modal-image" class ="w-45 h-auto max-h-40 object-contain rounded-xl mb-6">
+        <img id ="modal-image" class=" w-40 h-40 object-cover rounded-lg border item-center mx-auto">
    <div class="gap-4 flex flex-col w-full"><div class="gap-4 flex flex-col w-full">
         <div class ="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 w-full">
           <h2 id="modal-title" class="border bg-mauve p-2 font-vibes font-bold text-2xl text-yellow-950 rounded-lg break-words w-full md:w-3/4"></h2>
@@ -102,22 +102,32 @@
                 <p>Specifications </p>
                 <span id="spec-arrow">▼</span>
             </button>
+        
 
-            <div class="dropdown-body hidden overflow-y-auto flex flex-col gap-2 items-stretch bg-gray-100 p-2 rounded-lg">
+            <div id = "spec-input" class=" dropdown-body hidden overflow-y-auto flex flex-col gap-2 items-stretch bg-gray-100 p-2 rounded-lg">
+
+
+              <div id="spec-container">
                 <textarea id="spec-box" maxlength="200" placeholder="Add your specification " class="w-full h-full rounded-lg resize-y overflow-y-auto"></textarea>
+
                 <div class= "flex justify-end">
-                 <button id="save-spec" class=" w-20 bg-blue-300 hover:bg-blue-700 text-amber-950 p-2 rounded-lg">Save</button>
+                    <button id="save-spec" class=" w-20 bg-blue-300 hover:bg-blue-700 text-amber-950 p-2 rounded-lg">Save</button>
                 </div>
+              </div>
+
+                 <div id="specs-list" class="flex flex-col gap-2"></div>
             </div>
-        </div>
+             
        
-<div class="order-placeholder">
+<div id="order-placeholder">
         <button class="order-btn rounded-xl bg-blue-500 hover:bg-blue-700 text-white p-2">Place Order</button>
+</div>
+
  </div>
- </div>
- <button class="arrow right absolute right-10 h-[100px] top-1/2 -translate-y-1/2 bg-blue-200 bg-opacity-100 hover:bg-blue-400 hover:bg-opacity-50 text-white p-2 rounded-full">&#10095;</button>
+
 
 </div>
+<button class ="arrow right absolute right-10 h-[100px] top-1/2 -translate-y-1/2 bg-blue-200 bg-opacity-100 hover:bg-blue-400 hover:bg-opacity-50 text-white p-2 rounded-full">&#10095;</button>
 </div>
   {% block items %}
   {% endblock %}
